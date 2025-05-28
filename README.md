@@ -50,6 +50,11 @@ flashing "-with-filesystem" - *your files will be erased!*
 
 Here are some cool community projects and resources that you might find useful / inspirational! Note that code at the links below has not been tested by us and we're not able to offer support with it.
 
+### C/C++
+- :link: [(C++) Galactic Unicorn Scrolling Quote Demo](https://github.com/ahnlak-rp2040/gu-scrolling-quote)
+- :link: [(C++) Multiple Unicorns as a single display](https://github.com/gadgetoid/gu-multiverse)
+- :link: [(C++) Galactic Unicorn Bluetooth Audio Visualizer](https://github.com/Gadgetoid/galactic-bluetooth-audio)
+
 ### Galactic
 - :link: [Galactic Unicorn MQTT scroller (and 3D printed case)](https://github.com/ucl-casa-ce/Galactic-Unicorn-MQTT-Scroller)
 - :link: [Compiling custom pimoroni-pico MicroPython (with ulab)](https://medium.com/@iestynlloyd/galactic-unicorns-and-custom-pimoroni-pico-firmware-38dd7c5913b8)
