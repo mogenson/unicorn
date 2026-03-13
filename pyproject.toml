@@ -1,0 +1,2 @@
+[tool.ty.environment]
+extra-paths = ["mocks", "bus_sign", "modules/wireless"]

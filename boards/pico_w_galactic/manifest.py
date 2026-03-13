@@ -1,15 +1,16 @@
 include("$(PORT_DIR)/boards/manifest.py")
 
-require("aioble")
-require("aiohttp")
+# micropython-lib deps
 require("bundle-networking")
-require("sdcard")
-require("urllib.urequest")
+require("aiohttp")
 
+# stub typing annotations on device
+freeze("$(MPY_DIR)/../.micropython/lib", "typing.py")
+
+# freeze pimoroni modules
 freeze("$(MPY_DIR)/../pimoroni-pico/micropython/modules_py", "pimoroni.py")
 freeze("$(MPY_DIR)/../pimoroni-pico/micropython/modules_py", "boot.py")
-
-freeze("../../modules/wireless")
+freeze("$(MPY_DIR)/../../modules/wireless", "ezwifi.py")
 
 # main application
-freeze("../../bus-sign")
+freeze("$(MPY_DIR)/../../bus_sign")
